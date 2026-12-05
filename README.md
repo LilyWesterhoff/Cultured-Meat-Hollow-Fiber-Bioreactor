@@ -24,14 +24,14 @@ This Streamlit application models "best-case" scenario continuous harvest of sus
 
    **macOS / Linux**
    ```bash
-   python3.13 -m venv venv. # Use Python 3.11–3.13
+   python3.13 -m venv venv  # Use Python 3.11–3.13
    source venv/bin/activate
    pip install -r requirements.txt
    ```
 
    **Windows** (Command Prompt or PowerShell)
    ```
-   py -3.13 -m venv venv. # Use Python 3.11–3.13
+   py -3.13 -m venv venv  # Use Python 3.11–3.13
    venv\Scripts\activate
    pip install -r requirements.txt
    ```
