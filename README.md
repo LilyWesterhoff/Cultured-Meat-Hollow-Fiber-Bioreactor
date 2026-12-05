@@ -6,7 +6,11 @@ This Streamlit application models "best-case" scenario continuous harvest of sus
 
 - Interactive parameter adjustment for bioreactor and cell parameters
 - Real-time calculation of pressure, velocity, and concentration profiles
-- Visualization of results 
+- Visualization of results
+
+## Requirements
+
+- **Python 3.11–3.13**. The package versions pinned in `requirements.txt` are compatible with these Python versions. If you don't have one of them, download it from [python.org](https://www.python.org/downloads/).
 
 ## Installation
 
@@ -17,9 +21,18 @@ This Streamlit application models "best-case" scenario continuous harvest of sus
    ```
 
 2. Create a virtual environment and install dependencies:
+
+   **macOS / Linux**
+   ```bash
+   python3.13 -m venv venv. # Use Python 3.11–3.13
+   source venv/bin/activate
+   pip install -r requirements.txt
    ```
-   python -m venv venv
-   source venv/bin/activate   # On Windows: venv\Scripts\activate
+
+   **Windows** (Command Prompt or PowerShell)
+   ```
+   py -3.13 -m venv venv. # Use Python 3.11–3.13
+   venv\Scripts\activate
    pip install -r requirements.txt
    ```
 
@@ -31,10 +44,6 @@ streamlit run solve_pmm_model.py
 ```
 
 The app will be available at http://localhost:8501
-Steps 2-3 can be automatically completed by running the setup shell script: 
-```
-zsh setup_venv.sh 
-```
 
 ## License
 
